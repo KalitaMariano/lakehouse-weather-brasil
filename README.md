@@ -99,7 +99,7 @@ Indicadores de precipitação:
 - Precipitação média diária.
 - Maior precipitação diária.
 - Quantidade de dias chuvosos.
-- Total de dias analisados.
+- Total de dias analisados
 
 ## 📂 Estrutura do repositório
 
